@@ -1,6 +1,6 @@
 # Stock Price Forecasting using Machine Learning and Transformer
 
-This is a project for the "Decision Support Systems" course at Hanoi University of Science and Technology. It aims to forecast stock closing prices by comparing various machine learning models and implementing a state-of-the-art Transformer architecture.
+This is a project for the "Decision Support Systems". It aims to forecast stock closing prices by comparing various machine learning models and implementing a state-of-the-art Transformer architecture.
 
 ## Key Achievements
 
